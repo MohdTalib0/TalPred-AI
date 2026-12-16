@@ -1,0 +1,39 @@
+title: "[Q&A] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking about TalPred. Search existing discussions first; your question may already have an answer.
+        Found a bug? Please open an issue instead. Found a security problem? Don't post it here; email hi@mohdtalib.com.
+        TalPred is a research project. Nothing here is investment advice, and questions asking for trade recommendations won't be answered.
+  - type: dropdown
+    id: context
+    attributes:
+      label: "What is your question about?"
+      options:
+        - "Methodology and evaluation"
+        - "Results and research findings"
+        - "Reproducing or running the pipeline"
+        - "Data and features"
+        - "Something else"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "Your question"
+      description: "What are you trying to do or understand?"
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: "What you tried"
+      description: "Commands, settings or sources you checked, and what happened. Paste logs as text, not screenshots."
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: "Setup details (if you ran it)"
+      description: "OS, Python version, the command or pipeline step you ran, and the commit you're on. Leave blank for method questions."
+      placeholder: "Windows 11, Python 3.11, python -m scripts.daily_pipeline --step 5, commit abc1234"
